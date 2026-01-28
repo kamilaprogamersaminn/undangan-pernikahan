@@ -4,216 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>resepsi</title>
-     <style>
- body {
-  margin: 0;
-  padding: 0;
-  font-family: 'Segoe UI', sans-serif;
-  background-image: url(img/cantik.webp);
-  background-size: cover;
-}
-
-.hlmn {
-   width: 100%;
-   min-height: 100vh; /* Pakai min-height agar bisa discroll jika konten panjang */
-   display: flex;
-   flex-direction: column;
-   justify-content: center; /* Tengah Vertikal */
-   align-items: center;
-   text-align: center;     /* Tengah Horizontal */
-   padding: 20px;
-   box-sizing: border-box;
-    
-}
-
-.container {
-  max-width: 500px;
-  padding: 15px;
-}
-
-h1 {
-  font-size: 2rem;
-  color: #8b4a32;
-  margin-bottom: 10px;
-}
-
-h2 {
-  font-size: 1.2rem;
-  color: #b36647;
-  margin-top: 0;
-}
-
-h3 {
-  font-size: 1.5rem;
-  color:#b36647;
-  line-height: 1.6;
-}
-
-button {
-  margin-top: 25px;
-  padding: 12px 30px;
-  font-size: 1.1rem;
-  background-color: #b36647;
-  color: white;
-  border: none;
-  border-radius: 15px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-button:hover {
-  background-color: #a14a3c;
-}
-
-.foto-pasangan {
-  margin-top: 20px;
-  width: 100%;
-  max-width: 400px;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-}
-
-
-
-
-
-
-
-
-
-
-
-/* 1. Reset Dasar */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* 2. Halaman Utama */
-.hlmn {
-  width: 100%;
-  min-height: 100vh;
-  background: linear-gradient(to right, #ece9e6, #ffffff);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 40px 20px;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-/* 3. Container LEBAR */
-.container {
-  background-color: #ffffff;
-  width: 100%;
-  max-width: 900px; /* Lebar maksimal besar */
-  padding: 50px;
-  border-radius: 15px;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
-  text-align: center;
-  border: 1px solid #f0f0f0;
-  
-  display: flex;
-  flex-wrap: wrap; 
-  justify-content: center;
-  align-items: center;
-  gap: 30px; /* Jarak antar elemen sedikit diperlebar */
-}
-
-/* 4. Mengatur Elemen Full Width */
-h1, h2, .btnkembali {
-  width: 100%;
-}
-
-/* Style Judul */
-h1 {
-  font-size: 2.5rem;
-  color: #bfa67a;
-  margin-bottom: 10px;
-  text-shadow: 1px 1px 2px rgba(0,0,0,0.1); /* Sedikit bayangan teks */
-}
-
-h2 {
-  font-size: 2rem;
-  color: #333;
-  margin: 20px 0;
-  font-weight: 700;
-}
-
-/* --- BAGIAN YANG DIUBAH: PARAGRAF TEBAL --- */
-p {
-  width: 100%;
-  color: #000000;      /* Diubah jadi hitam pekat agar kontras */
-  font-weight: 600;    /* 600 = Semi Bold (Agak Tebal). Bisa ganti 'bold' jika ingin sangat tebal */
-  font-size: 1.05rem;  /* Ukuran huruf sedikit dibesarkan */
-  line-height: 1.6;    /* Jarak antar baris dirapatkan sedikit */
-  max-width: 800px;
-  margin: 0 auto 20px auto;
-}
-
-/* 5. Kotak Waktu/Tempat (Kiri) */
-.container > div {
-  background-color: #fcfcfc;
-  padding: 30px;
-  border-radius: 12px;
-  border-left: 6px solid #bfa67a; /* Garis lebih tebal */
-  border: 1px solid #eee; /* Tambahan border tipis sekeliling */
-  border-left-width: 6px; /* Memastikan border kiri tebal */
-  text-align: left;
-  
-  /* Supaya tulisan di dalam kotak detail juga tebal */
-  font-weight: 600; 
-  color: #222;
-  font-size: 1rem;
-  line-height: 2; /* Spasi antar baris detail diperlebar */
-  
-  flex: 1;
-  min-width: 300px;
-}
-
-/* 6. Foto Pasangan (Kanan) */
-.foto-pasangan {
-  width: 100%;
-  max-width: 350px;
-  height: 320px;
-  object-fit: cover;
-  border-radius: 12px;
-  box-shadow: 12px 12px 0px #bfa67a; /* Shadow tebal */
-  
-  flex: 1; 
-  min-width: 300px;
-}
-
-/* 7. Tombol */
-.btnkembali {
-  width: auto;
-  margin-top: 30px;
-  padding: 15px 50px;
-  background-color: #dfae6a;
-  color: #fff;
-  border: none;
-  font-size: 1.1rem;
-  font-weight: bold; /* Tombol juga ditebalkan */
-  letter-spacing: 1px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.btnkembali:hover {
-  background-color: #d6663a;
-  color: #fff;
-  transform: scale(1.05); /* Efek membesar sedikit saat disentuh */
-}
-
-  
-  .foto-pasangan {
-    height: auto;
-    margin-top: 20px;
-    box-shadow: 6px 6px 0px #d3c8b5;
-  }
-
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
      <!-- Halaman 2 -->
@@ -231,23 +22,21 @@ p {
 
           <h2>💍ྀི𝑨𝒇𝒏𝒂𝒏 𝒂𝒓𝒔𝒉𝒂𝒌𝒂 & 𝑹𝒆𝒚𝒏𝒂𝒎𝒊𝒍𝒂💍♡</h2>
 
-          <div>  
-            🗓️ Hari/Tanggal: rabu, 25 mei 2035<br>
-            ⏰ Waktu: 10.00 WIB - selesai<br>
-            📍 Tempat: adalah pokoknya.
+           <img src="img/tuu.webp" alt="Foto Pasangan" class="foto-pasangan"/>
+
+          <div class="rep">
+            <h3>𝑹𝒆𝒔𝒆𝒑𝒔𝒊</h3> 
+            <p>🗓️ Hari/Tanggal: rabu, 25 mei 2035</p>
+            <p>  ⏰ Waktu: 10.00 WIB - selesai</p>
+            <p>  📍 Tempat: adalah pokoknya.</p>
           </div>
-
-
-          <img src="img/tuu.webp" alt="Foto Pasangan" class="foto-pasangan"/>
 
           <p>Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
           <p>Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
-
-          <button class="btnkembali" onclick="btnkembali()">𝒓𝒆𝒕𝒖𝒓𝒏</button>
-
+           
        </div>
-    </section>
-           <script src="script.js"></script>
-
-</body>
-</html>
+        <button class="btnkembali" onclick="btnkembali()">𝑹𝒆𝒕𝒖𝒓𝒏</button>
+       <section>
+        <script src="script.js"></script>
+<body>
+  <head>
