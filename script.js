@@ -3,5 +3,5 @@ function btn() {
 }
       function btnkembali() {
     localStorage.removeItem("isLoggedIn");
-    window.location.href = "sampul.html";
+    window.location.href = "index.html";
 }

@@ -7,7 +7,7 @@
   margin: 0;
   padding: 0;
   font-family: 'Segoe UI', sans-serif;
-  background-image: url(img/oke.jpg);
+  background-image: url(img/poto.htm);
   background-size: cover;
 }
 
@@ -27,7 +27,7 @@
 .container {
   background-color:transparent;
   width: 100%;
-  max-width: 700px; 
+  max-width: 800px; 
   padding: 50px;
   border-radius: 15px;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
@@ -59,7 +59,6 @@ p {
   margin-top: 0;
   font-weight: bold; 
   line-height: 1.6;
-
 }
 
 h3 {
@@ -91,7 +90,7 @@ button:hover {
 .foto-pasangan {
   margin-top: 20px;
   width: 100%;
-  max-width: 400px;
+  max-width: 600px;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
   position: relative;
@@ -99,5 +98,23 @@ button:hover {
   margin: 10px auto; 
 }
 
+.pesan {
+    margin-bottom: 15px;
+}
+
+.pesan label {
+    display: flex;
+    margin-bottom: 2px;
+    font-weight: 600;
+
+}
 
 
+.pesan input,
+.pesan textarea {
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    border: 5px solid #ccc;
+    font-family: poppins, sans-serif;
+}
